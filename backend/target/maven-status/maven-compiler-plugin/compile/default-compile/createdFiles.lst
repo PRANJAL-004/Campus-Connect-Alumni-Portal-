@@ -11,6 +11,7 @@ com\alumniconnect\repository\InterviewAnswerRepository.class
 com\alumniconnect\entity\InterviewAnswer.class
 com\alumniconnect\config\WebSocketConfig.class
 com\alumniconnect\controller\AIInterviewController.class
+com\alumniconnect\dto\ai\ChatbotResponse.class
 com\alumniconnect\dto\EventDTO.class
 com\alumniconnect\repository\EventRepository.class
 com\alumniconnect\entity\Message.class
@@ -44,6 +45,7 @@ com\alumniconnect\entity\StudentProfile.class
 com\alumniconnect\repository\ConnectionRepository.class
 com\alumniconnect\entity\StudentProfile$StudentProfileBuilder.class
 com\alumniconnect\dto\AlumniProfileDTO.class
+com\alumniconnect\controller\SupportChatbotController.class
 com\alumniconnect\entity\InterviewSession.class
 com\alumniconnect\dto\ResumeDTO$ResumeDTOBuilder.class
 com\alumniconnect\service\MockInterviewService.class
@@ -92,6 +94,7 @@ com\alumniconnect\dto\ai\InterviewQuestionRequest.class
 com\alumniconnect\dto\ChatRequestDTO.class
 com\alumniconnect\dto\AuthRequest.class
 com\alumniconnect\dto\ai\InterviewQuestionResponse$InterviewQuestionResponseBuilder.class
+com\alumniconnect\dto\ai\ChatbotRequest.class
 com\alumniconnect\dto\RecommendedJobDTO$RecommendedJobDTOBuilder.class
 com\alumniconnect\service\llm\GeminiService.class
 com\alumniconnect\dto\MessageCreateRequest.class
@@ -139,6 +142,7 @@ com\alumniconnect\dto\ai\AnswerEvaluationRequest.class
 com\alumniconnect\entity\VerificationStatus.class
 com\alumniconnect\service\UserService.class
 com\alumniconnect\dto\ai\InterviewSummaryResponse.class
+com\alumniconnect\service\SupportChatbotService.class
 com\alumniconnect\service\MessageService.class
 com\alumniconnect\service\listener\ChatEventListener.class
 com\alumniconnect\dto\AuthResponse$AuthResponseBuilder.class
